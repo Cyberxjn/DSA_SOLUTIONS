@@ -309,6 +309,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0198-house-robber](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0221-maximal-square) |
 | [0238-product-of-array-except-self](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0287-find-the-duplicate-number) |
@@ -471,6 +472,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0152-maximum-product-subarray](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0221-maximal-square) |
 | [0338-counting-bits](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0392-is-subsequence) |
 ## Greedy
@@ -496,6 +498,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 ## Matrix
 |  |
 | ------- |
+| [0221-maximal-square](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0221-maximal-square) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0304-range-sum-query-2d-immutable) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0832-flipping-an-image](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0832-flipping-an-image) |
