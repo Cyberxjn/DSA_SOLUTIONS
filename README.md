@@ -189,6 +189,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0010-regular-expression-matching](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0032-longest-valid-parentheses) |
@@ -466,6 +467,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0070-climbing-stairs) |
@@ -594,4 +596,8 @@ It motivates me to keep solving and sharing more DSA problems every day.
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0139-word-break) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
