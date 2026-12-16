@@ -302,6 +302,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0015-3sum](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0139-word-break) |
@@ -346,6 +347,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0844-backspace-string-compare](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0844-backspace-string-compare) |
 | [0962-maximum-width-ramp](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0962-maximum-width-ramp) |
@@ -354,6 +356,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0962-maximum-width-ramp](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0962-maximum-width-ramp) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/1019-next-greater-node-in-linked-list) |
@@ -379,6 +382,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0018-4sum](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0151-reverse-words-in-a-string) |
@@ -470,6 +474,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0010-regular-expression-matching](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0095-unique-binary-search-trees-ii) |
