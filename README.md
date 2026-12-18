@@ -201,6 +201,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0151-reverse-words-in-a-string](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0165-compare-version-numbers) |
 | [0187-repeated-dna-sequences](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0187-repeated-dna-sequences) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 | [0344-reverse-string](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0392-is-subsequence) |
@@ -444,6 +445,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0070-climbing-stairs](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0202-happy-number) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0556-next-greater-element-iii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0556-next-greater-element-iii) |
 ## Floyd's Cycle Finding Algorithm
@@ -486,6 +488,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0198-house-robber](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0221-maximal-square) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 | [0338-counting-bits](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0392-is-subsequence) |
 ## Greedy
@@ -582,6 +585,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | ------- |
 | [0070-climbing-stairs](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0139-word-break) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 ## Backtracking
 |  |
 | ------- |
@@ -593,6 +597,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | ------- |
 | [0022-generate-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0032-longest-valid-parentheses) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -605,4 +610,5 @@ It motivates me to keep solving and sharing more DSA problems every day.
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 <!---LeetCode Topics End-->
