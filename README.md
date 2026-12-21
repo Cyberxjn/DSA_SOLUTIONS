@@ -445,6 +445,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0070-climbing-stairs](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0202-happy-number) |
+| [0233-number-of-digit-one](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0556-next-greater-element-iii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0556-next-greater-element-iii) |
@@ -488,6 +489,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0198-house-robber](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0221-maximal-square) |
+| [0233-number-of-digit-one](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 | [0338-counting-bits](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0392-is-subsequence) |
@@ -610,5 +612,6 @@ It motivates me to keep solving and sharing more DSA problems every day.
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
+| [0233-number-of-digit-one](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 <!---LeetCode Topics End-->
