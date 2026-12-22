@@ -223,6 +223,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0279-perfect-squares) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0449-serialize-and-deserialize-bst) |
 | [0513-find-bottom-left-tree-value](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0515-find-largest-value-in-each-tree-row) |
@@ -447,6 +448,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0202-happy-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0202-happy-number) |
 | [0233-number-of-digit-one](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
+| [0279-perfect-squares](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0279-perfect-squares) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0556-next-greater-element-iii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0556-next-greater-element-iii) |
 ## Floyd's Cycle Finding Algorithm
@@ -491,6 +493,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0221-maximal-square](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0221-maximal-square) |
 | [0233-number-of-digit-one](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
+| [0279-perfect-squares](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0392-is-subsequence) |
 ## Greedy
@@ -614,4 +617,12 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0010-regular-expression-matching](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
 | [0233-number-of-digit-one](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
