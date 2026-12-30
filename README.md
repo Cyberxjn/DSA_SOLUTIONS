@@ -336,6 +336,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0611-valid-triangle-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0611-valid-triangle-number) |
 | [0643-maximum-average-subarray-i](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0724-find-pivot-index) |
+| [0746-min-cost-climbing-stairs](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0746-min-cost-climbing-stairs) |
 | [0817-linked-list-components](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0817-linked-list-components) |
 | [0821-shortest-distance-to-a-character](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0832-flipping-an-image) |
@@ -504,6 +505,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0338-counting-bits](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0746-min-cost-climbing-stairs) |
 ## Greedy
 |  |
 | ------- |
