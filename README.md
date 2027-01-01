@@ -457,6 +457,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0509-fibonacci-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0556-next-greater-element-iii) |
+| [1137-n-th-tribonacci-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/1137-n-th-tribonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -506,6 +507,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0392-is-subsequence](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0746-min-cost-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/1137-n-th-tribonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -603,6 +605,7 @@ It motivates me to keep solving and sharing more DSA problems every day.
 | [0139-word-break](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0139-word-break) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0241-different-ways-to-add-parentheses) |
 | [0509-fibonacci-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Cyberxjn/DSA_SOLUTIONS/tree/master/1137-n-th-tribonacci-number) |
 ## Backtracking
 |  |
 | ------- |
